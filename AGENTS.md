@@ -35,11 +35,15 @@ agents. Same facts, two renderings.
 When a task touches orchestration, read `relay.graph.json` first and `plans.graph.json`
 second; go to the prose only for detail the graphs don't carry.
 
-## Current round: round 1
+## Current round: parked after round 4
 
-Start at `tasks/round-1/00-ROUND-1.md`. It exists because the repo is mid-rewrite and the
-tree currently doesn't pass its own CI — read that file before writing any new code. Round 1
-is reconciliation, not new features.
+Rounds 1–4 are done (`tasks/round-4/AUDIT-R4.md`): CI passes, dead `ai/` surface resolved
+(deliberately dead, git history is the archive), `/api/metrics` removed, README/CHANGELOG
+reconciled. **Per the round-4 brief, there is no round-5 brief until Nova writes one** — do
+not invent one. Two items are proposed, not planned: `web-infra.json` has drifted (five n3xu5
+additions missing since its 2026-07-19 `generatedAt`) and workspace sibling-project dependency
+resolution. If Nova says "continue" without a round-5 brief existing, write one first per step
+6 of the protocol below, scoped to those two proposals unless she says otherwise.
 
 ## The round protocol — this is how you run unattended
 
