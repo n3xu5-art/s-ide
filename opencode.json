@@ -10,7 +10,14 @@
     "tasks/round-*/*.md"
   ],
   "permission": {
-    "edit": "allow",
+    "external_directory": {
+      "*": "deny"
+    },
+    "edit": {
+      "*": "allow",
+      "../*": "deny",
+      "../**": "deny"
+    },
     "bash": {
       "*": "deny",
       "ls*": "allow",
