@@ -67,8 +67,9 @@ loop. **Do not start the next round without being told to continue.**
 
 **"Implemented" is not a result.** For every acceptance criterion, show the command you ran
 and its actual output. This rule is inherited from n3xu5/mythos-os and exists because
-`main.py self-check .` currently fails outright — three tests are red on the tree right now,
-and nobody would know that from reading the code.
+`main.py self-check .` failed outright in round 1 (three TOML tests were red). It passes now
+(141 tests, Gate below), so run it and read the output rather than trusting either this line or
+any summary.
 
 ## Stop conditions — halt and wait for Nova
 
@@ -125,8 +126,8 @@ decided once.
 - `graph/types.py` — `FileNode`, `Edge`, `ProjectGraph`, `Definition`.
 - `process/` — subprocess lifecycle management (used by the Processes tab and `run` command).
 - `examples/calculator/` — reference project used by tests and manual QA.
-- `test/test_suite.py` — the whole test suite, stdlib `unittest`, currently 134 tests green
-  (see `python main.py self-check .`).
+- `test/test_suite.py` — the whole test suite, stdlib `unittest`, 141 tests, all green today
+  (see `just check` and `python main.py self-check .`).
 - `relay.graph.json` — hand-authored orchestration graph (Opus → subsystems → jobs/gates),
   served via `/api/infra?graph=relay`. Committed.
 - `plans.graph.json` — generated plans graph (Vault → tiers/stages/blocking), served via
@@ -147,12 +148,11 @@ decided once.
   — none of it committed. `README.md` already describes the post-rewrite architecture; the
   code and tests haven't fully caught up. Do not assume a clean `git diff` means nothing
   changed — check `git status` yourself.
-- **CI is currently broken as written.** `.github/workflows/ci.yml` runs
-  `python main.py self-check . --json`; `self-check` has no `--json` flag. This has presumably
-  never actually run green since the flag was added to the workflow.
-- **3 pre-existing test failures**, all in `TestTomlParser`: `test_cargo_toml_deps`,
-  `test_generic_toml_keys`, `test_pyproject_tool_detection`. Not yet triaged as caused by the
-  rewrite or older.
+- **CI:** `.github/workflows/ci.yml` runs `python main.py self-check . --json`. The `--json`
+  flag exists (`main.py`, `self-check` parser) as of 2026-11-12. Whether CI itself is green
+  has not been checked from here.
+- **Round 1's three TOML failures are gone.** `test_cargo_toml_deps`, `test_generic_toml_keys`
+  and `test_pyproject_tool_detection` pass on the tree as of 2026-11-12; all 141 tests do.
 - **Files tracked in git despite matching `.gitignore`:** `.nodegraph.json`,
   `.side-metrics.json`, all of `versions/*.tar.gz`. The ignore rules were added after these
   were already committed, so they keep showing as modified on every parse/profile run.
@@ -169,3 +169,27 @@ python main.py self-check .       # tests + parse + doc audit — the audit gate
 `self-check` is this repo's equivalent of `scripts/audit.mjs` in n3xu5/mythos-os: every round
 after round 1 self-certifies against it. If you extend it (new checks, the `--json` flag CI
 needs), that's exactly the kind of thing that belongs in `ARCHITECTURE-DECISIONS.md`.
+
+## Gate
+
+`just check` (the `justfile` in this directory; `just` is installed here) runs these steps in
+order. Stdlib only: no installs, no network, no server, no root, no key.
+
+- `snapshot`: records `git status` and the tracked-file diff in `.git/sside-gate.before`
+  (outside the tree).
+- `test`: `python3 test/test_suite.py -q`. Must exit 0. 141 tests, none failing today. There is
+  no known-failure list, so any failing test fails the gate. A ratchet goes in the `justfile`
+  only if a failure has to be recorded as known.
+- `self-check`: `python3 main.py self-check .`. Must exit 0 and print `SUMMARY: ALL CHECKS
+  PASSED`. It runs the tests a second time, so the suite runs twice per gate. Doc-audit findings
+  (missing, stale and empty READMEs: 1, 4 and 1 today) are non-fatal in `self-check` and are not
+  gated here.
+- `compile`: `py_compile` over the 40 tracked `.py` files. Untracked files are not checked.
+  Writes `__pycache__/`, which is git-ignored.
+- `unchanged`: fails if `git status` or the tracked diff differs from the snapshot. It restores
+  nothing. `plans.graph.json` has someone else's uncommitted edit in it, so the gate never runs
+  `git checkout` on it; a step that rewrites it must be stopped and reported instead.
+
+It does not cover: any running behaviour (`serve`, `run.py`, the GUI, `gui/app.html`), the
+bridge endpoints' responses beyond what the suite asserts, formatting or linting (no tool is set
+up for either), dependency or security audits, or the GitHub CI workflow.
