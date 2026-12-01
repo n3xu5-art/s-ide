@@ -4,9 +4,33 @@
   "meta": {
     "name": "Vault plans graph",
     "description": "Tiers, stages, and blocking across every project and task note in the vault. Generated — never hand-edit.",
-    "generatedAt": "2026-09-12T05:06:26Z"
+    "generatedAt": "2026-12-01T04:59:38Z"
   },
   "nodes": [
+    {
+      "id": "pro-35c4p3",
+      "label": "35C4P3",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "35C4P3",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "active",
+      "childIds": []
+    },
+    {
+      "id": "pro-a11y-practice",
+      "label": "a11y-practice — accessible web for public organizations",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "a11y-practice — accessible web for public organizations",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "active",
+      "childIds": []
+    },
     {
       "id": "pro-backups",
       "label": "backups",
@@ -17,6 +41,18 @@
       "estimateHours": 0,
       "tech": [],
       "status": "active",
+      "childIds": []
+    },
+    {
+      "id": "pro-blind-faith",
+      "label": "Blind Faith",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Blind Faith",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "done",
       "childIds": []
     },
     {
@@ -68,6 +104,30 @@
       "childIds": []
     },
     {
+      "id": "pro-n0v4-101",
+      "label": "N0V4-101 — High-Tech, Low-Magic",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "nigredo",
+      "detail": "N0V4-101 — High-Tech, Low-Magic",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "active",
+      "childIds": []
+    },
+    {
+      "id": "pro-opencampus",
+      "label": "OpenCampus",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "nigredo",
+      "detail": "OpenCampus",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "active",
+      "childIds": []
+    },
+    {
       "id": "pro-personal-data-archive",
       "label": "personal data archive",
       "kind": "project",
@@ -80,12 +140,12 @@
       "childIds": []
     },
     {
-      "id": "pro-savug-licensing",
-      "label": "SAVUG — get licensed",
+      "id": "pro-r7000-node-bringup",
+      "label": "R7000 bring-up — salvaged router for the parents'-house node",
       "kind": "project",
       "category": "unsorted",
       "stage": "",
-      "detail": "SAVUG — get licensed",
+      "detail": "R7000 bring-up — salvaged router for the parents'-house node",
       "estimateHours": 0,
       "tech": [],
       "status": "active",
@@ -116,6 +176,18 @@
       "childIds": []
     },
     {
+      "id": "pro-video-essays",
+      "label": "video essays",
+      "kind": "project",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "video essays",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "active",
+      "childIds": []
+    },
+    {
       "id": "pro-workspace-overhaul",
       "label": "workspace overhaul",
       "kind": "project",
@@ -125,6 +197,54 @@
       "estimateHours": 0,
       "tech": [],
       "status": "active",
+      "childIds": []
+    },
+    {
+      "id": "tas-apply-broward-health-financial-assistance",
+      "label": "Apply for Broward Health financial assistance",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Apply for Broward Health financial assistance",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
+      "id": "tas-apply-for-public-defender",
+      "label": "File the public defender application with the Clerk",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "File the public defender application with the Clerk",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "done",
+      "childIds": []
+    },
+    {
+      "id": "tas-ask-counsel-about-leaving-florida",
+      "label": "Ask counsel, in writing, whether you may leave Florida",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Ask counsel, in writing, whether you may leave Florida",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
+      "id": "tas-assemble-pd-intake-packet",
+      "label": "Assemble the pre-arraignment packet for counsel",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Assemble the pre-arraignment packet for counsel",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
       "childIds": []
     },
     {
@@ -182,6 +302,30 @@
       "category": "unsorted",
       "stage": "",
       "detail": "City tour company registration — annual renewal",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
+      "id": "tas-confirm-case-number-and-arraignment",
+      "label": "Find the case number and the arraignment date",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Find the case number and the arraignment date",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "in-progress",
+      "childIds": []
+    },
+    {
+      "id": "tas-contact-advocacy-orgs",
+      "label": "Contact two organisations about volunteer roles",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Contact two organisations about volunteer roles",
       "estimateHours": 0,
       "tech": [],
       "status": "open",
@@ -260,6 +404,18 @@
       "childIds": []
     },
     {
+      "id": "tas-proposed-doc_11-2027-08-18-deadline",
+      "label": "Confirm: deadline on 2027-08-18 (DOC_11 p.1)",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Confirm: deadline on 2027-08-18 (DOC_11 p.1)",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "proposed",
+      "childIds": []
+    },
+    {
       "id": "tas-record-first-aid-certs-for-all-three",
       "label": "Record first-aid cert body + expiry for Nova, Gair, August",
       "kind": "task",
@@ -284,6 +440,42 @@
       "childIds": []
     },
     {
+      "id": "tas-request-arrest-and-booking-records",
+      "label": "Public records request — arrest report, booking, property",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Public records request — arrest report, booking, property",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
+      "id": "tas-request-itemized-hospital-bill",
+      "label": "Request the itemized hospital bill",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Request the itemized hospital bill",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
+      "id": "tas-restart-remote-work-pipeline",
+      "label": "Restart the remote and freelance work pipeline",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Restart the remote and freelance work pipeline",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
+    },
+    {
       "id": "tas-stand-up-an-owned-git-remote",
       "label": "Stand up a git remote I own",
       "kind": "task",
@@ -294,42 +486,49 @@
       "tech": [],
       "status": "open",
       "childIds": []
+    },
+    {
+      "id": "tas-write-arrest-narrative",
+      "label": "Write the arrest narrative while it's still fresh",
+      "kind": "task",
+      "category": "unsorted",
+      "stage": "",
+      "detail": "Write the arrest narrative while it's still fresh",
+      "estimateHours": 0,
+      "tech": [],
+      "status": "open",
+      "childIds": []
     }
   ],
   "edges": [
     {
-      "from": "pro-savug-licensing",
-      "to": "tas-book-accountant-consult",
+      "from": "pro-35c4p3",
+      "to": "tas-apply-broward-health-financial-assistance",
       "type": "schedules"
     },
     {
-      "from": "pro-savug-licensing",
-      "to": "tas-book-georgia-attorney-consult",
+      "from": "pro-35c4p3",
+      "to": "tas-ask-counsel-about-leaving-florida",
       "type": "schedules"
     },
     {
-      "from": "pro-savug-licensing",
-      "to": "tas-call-city-tourism-division",
+      "from": "pro-35c4p3",
+      "to": "tas-assemble-pd-intake-packet",
       "type": "schedules"
     },
     {
-      "from": "pro-savug-licensing",
-      "to": "tas-call-ga-dnr-guiding-on-state-land",
+      "from": "pro-35c4p3",
+      "to": "tas-confirm-case-number-and-arraignment",
       "type": "schedules"
     },
     {
-      "from": "pro-savug-licensing",
-      "to": "tas-city-tour-registration-annual-renewal",
+      "from": "pro-35c4p3",
+      "to": "tas-contact-advocacy-orgs",
       "type": "schedules"
     },
     {
       "from": "pro-savug-site",
       "to": "tas-fetch-and-commit-savug-fonts",
-      "type": "schedules"
-    },
-    {
-      "from": "pro-savug-licensing",
-      "to": "tas-get-general-liability-quote",
       "type": "schedules"
     },
     {
@@ -348,6 +547,11 @@
       "type": "schedules"
     },
     {
+      "from": "pro-35c4p3",
+      "to": "tas-proposed-doc_11-2027-08-18-deadline",
+      "type": "schedules"
+    },
+    {
       "from": "pro-savug-safety",
       "to": "tas-record-first-aid-certs-for-all-three",
       "type": "schedules"
@@ -355,6 +559,26 @@
     {
       "from": "pro-savug-site",
       "to": "tas-register-savug-art-domain",
+      "type": "schedules"
+    },
+    {
+      "from": "pro-35c4p3",
+      "to": "tas-request-arrest-and-booking-records",
+      "type": "schedules"
+    },
+    {
+      "from": "pro-35c4p3",
+      "to": "tas-request-itemized-hospital-bill",
+      "type": "schedules"
+    },
+    {
+      "from": "pro-35c4p3",
+      "to": "tas-restart-remote-work-pipeline",
+      "type": "schedules"
+    },
+    {
+      "from": "pro-35c4p3",
+      "to": "tas-write-arrest-narrative",
       "type": "schedules"
     }
   ]
